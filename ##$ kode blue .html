@@ -1,0 +1,54 @@
+!DOCTYPE html>
+<html>
+<head>
+  <title>System Override</title>
+  <style>
+    body {
+      background: black;
+      color: #00ff00;
+      font-family: monospace;
+      padding: 20px;
+    }
+    #terminal {
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+
+<div id="terminal"></div>
+
+<script>
+  const terminal = document.getElementById("terminal");
+
+  const lines = [
+    "Connecting to remote node...",
+    "Bypassing firewall...",
+    "Access granted.",
+    "Extracting device metadata...",
+    "Device: ANDROID-X982",
+    "IP: 192.168.0.13",
+    "Accessing private storage...",
+    "Decrypting media folder...",
+    "Uploading embarrassing_photos.zip ...",
+    "Transfer complete.",
+    "",
+    "sekarang gw bisa akses hp lu.",
+    "salam @maryadi."
+  ];
+
+  let i = 0;
+
+  function typeLine() {
+    if (i < lines.length) {
+      terminal.innerHTML += lines[i] + "\n";
+      i++;
+      setTimeout(typeLine, 800);
+    }
+  }
+
+  typeLine();
+</script>
+
+</body>
+</html>
